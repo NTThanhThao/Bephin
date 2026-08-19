@@ -251,3 +251,79 @@ header {
     pointer-events: none; 
     user-select: none;
 }
+
+@media screen and (max-width: 768px) {
+    /* Chỉnh lại Header / Nav bar để xếp dọc */
+    header {
+        flex-direction: column;
+        padding: 15px 5%;
+        gap: 15px;
+    }
+    
+    .nav-side {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-group {
+        padding: 8px 20px;
+        gap: 15px;
+    }
+
+    .nav-group a {
+        font-size: 0.9rem;
+    }
+
+    .logo {
+        font-size: 2.8rem; /* Thu nhỏ logo trên điện thoại */
+        line-height: 1.2;
+    }
+
+    /* Chỉnh lại Hero Section */
+    .hero {
+        padding: 10px 15px 60px;
+    }
+
+    .main-coffee-img {
+        max-width: 220px; /* Thu nhỏ ly cà phê */
+    }
+
+    .slogan {
+        font-size: 1.2rem; /* Thu nhỏ chữ */
+        margin-bottom: 20px;
+    }
+
+    .btn-order {
+        padding: 12px 30px;
+        font-size: 1rem;
+    }
+
+    /* Chỉnh lại Menu chống bị tràn lề ngang (khắc phục lỗi thanh cuộn ngang) */
+    .menu-section {
+        padding: 40px 5%; /* Giảm lề 2 bên xuống còn 5% thay vì 10% */
+    }
+
+    .menu-title {
+        font-size: 2.2rem;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr; /* Đưa lưới Menu về dạng 1 cột duy nhất */
+        gap: 15px;
+    }
+
+    .menu-item {
+        padding: 15px;
+    }
+
+    .menu-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+        margin-right: 15px;
+    }
+
+    .menu-name {
+        font-size: 1.1rem;
+    }
+}
